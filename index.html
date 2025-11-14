@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calendar-app">
+        <header class="calendar-header">
+            <div class="left-controls">
+                <button id="prevBtn" aria-label="Previous month">◀</button>
+            </div>
+            <div class="center">
+                <div id="monthYear" class="month-year"></div>
+                <div class="weekdays">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+            </div>
+            <div class="right-controls">
+                <button id="nextBtn" aria-label="Next month">▶</button>
+                <button id="todayBtn">Today</button>
+            </div>
+        </header>
+
+        <main>
+            <div id="calendar" class="calendar-grid" role="grid"></div>
+        </main>
+
+        <footer class="notes">Click a day to add a simple event. Events persist in localStorage.</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
